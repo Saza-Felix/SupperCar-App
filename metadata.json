@@ -1,0 +1,6 @@
+{
+  "name": "Veloce R-One",
+  "description": "Smart OS mobile companion app for controlling a futuristic electric sports supercar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
