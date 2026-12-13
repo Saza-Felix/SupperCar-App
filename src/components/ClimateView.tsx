@@ -48,7 +48,7 @@ export function ClimateView({
           {!imgError ? (
             <img
               src={VEHICLE_IMAGES.cabinInterior}
-              alt="Bugatti Chiron sculpted carbon and blue leather interior"
+              alt="Veloce R-One sculpted carbon and alcantara interior"
               referrerPolicy="no-referrer"
               onError={() => setImgError(true)}
               className="absolute inset-0 h-full w-full object-cover object-center transition-all duration-300"

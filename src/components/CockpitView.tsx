@@ -349,7 +349,7 @@ export function CockpitView({
             {!topImgError ? (
               <img
                 src={VEHICLE_IMAGES.heroStudio}
-                alt="Three-quarter studio view of Bugatti Chiron"
+                alt="Three-quarter studio view of Veloce R-One"
                 referrerPolicy="no-referrer"
                 onError={() => setTopImgError(true)}
                 className={`w-full h-[240px] md:h-[280px] object-cover object-center transition-all duration-300 ${

@@ -108,7 +108,7 @@ export function Supercar3DStage({
       pointerOffsetX += (targetOffsetX - pointerOffsetX) * 0.06;
       pointerOffsetY += (targetOffsetY - pointerOffsetY) * 0.06;
 
-      // Continuous 3D orbital drift around the real Bugatti Chiron showroom angle
+      // Continuous 3D orbital drift around the showroom supercar
       const speed = current.ignitionOn ? 0.52 : 0.28;
       const autoOrbitYaw = prefersReducedMotion ? 0 : Math.sin(elapsed * speed) * 4.5;
       const autoOrbitPitch = prefersReducedMotion ? 0 : Math.cos(elapsed * speed * 0.8) * 1.4;
@@ -165,34 +165,22 @@ export function Supercar3DStage({
   return (
     <div
       ref={stageRef}
-      aria-label="Dynamic 3D showroom view of Bugatti Chiron"
+      aria-label="Dynamic 3D showroom view of Veloce R-One electric supercar"
       className="pointer-events-auto fixed inset-0 z-0 overflow-hidden bg-[#0A0B0E] cursor-grab active:cursor-grabbing select-none"
     >
-      {/* 3D Camera Rig wrapping responsive real Bugatti Chiron showroom photos */}
+      {/* 3D Camera Rig wrapping the studio hypercar image */}
       <div
         ref={cameraRigRef}
-        className="absolute inset-[-4%] will-change-transform"
+        className="absolute inset-[-4%] flex items-center justify-center will-change-transform"
         style={{ transformStyle: 'preserve-3d' }}
       >
-        {/* Mobile Portrait Real Bugatti Chiron */}
-        <img
-          src={VEHICLE_IMAGES.heroMobile}
-          alt="Bugatti Chiron in obsidian automotive studio"
-          referrerPolicy="no-referrer"
-          draggable={false}
-          className={`md:hidden h-full w-full object-cover object-center transition-all duration-500 ${
-            lightsOn || ignitionOn ? 'brightness-110 contrast-105' : 'brightness-90 contrast-100'
-          }`}
-        />
-
-        {/* Tablet & Desktop Widescreen Real Bugatti Chiron */}
         <img
           src={VEHICLE_IMAGES.heroStudio}
-          alt="Bugatti Chiron in obsidian automotive studio"
+          alt="Veloce R-One electric hypercar in dark architectural studio"
           referrerPolicy="no-referrer"
           draggable={false}
-          className={`hidden md:block h-full w-full object-cover object-center transition-all duration-500 ${
-            lightsOn || ignitionOn ? 'brightness-110 contrast-105' : 'brightness-90 contrast-100'
+          className={`w-full h-full object-contain scale-[1.24] sm:scale-110 md:scale-100 md:object-cover object-center transition-all duration-500 [mask-image:linear-gradient(to_bottom,transparent_4%,black_22%,black_78%,transparent_96%)] md:[mask-image:none] ${
+            lightsOn || ignitionOn ? 'brightness-115 contrast-105' : 'brightness-90 contrast-100'
           }`}
         />
       </div>

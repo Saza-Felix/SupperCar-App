@@ -186,8 +186,7 @@ export const AMBIENT_HUE_META: Record<AmbientHue, { label: string; hex: string }
 };
 
 export const VEHICLE_IMAGES = {
-  heroStudio: '/src/assets/images/chiron_hero_studio_1797145587271.jpg',
-  heroMobile: '/src/assets/images/chiron_hero_mobile_1797145778237.jpg',
+  heroStudio: '/src/assets/images/supercar_hero_studio_1797144094262.jpg',
   topView: '/src/assets/images/supercar_top_view_1797144095143.jpg',
-  cabinInterior: '/src/assets/images/chiron_cabin_interior_1797145587360.jpg',
+  cabinInterior: '/src/assets/images/supercar_cabin_interior_1797144096181.jpg',
 };
